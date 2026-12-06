@@ -8,3 +8,4 @@ crash.log
 *.key
 *.pem
 etcd-backup-age.key
+gitlab/
